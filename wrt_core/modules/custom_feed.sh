@@ -181,6 +181,16 @@ install_custom_feed() {
         return 1
     fi
 
+    if ! sync_repo_root_package_to_feed_dir "https://github.com/eamonxg/luci-theme-aurora.git" "" "$custom_feed_dir" "eamonxg/luci-theme-aurora.git" "luci-theme-aurora"; then
+        rm -rf "$custom_feed_dir"
+        return 1
+    fi
+    
+    if ! sync_repo_root_package_to_feed_dir "https://github.com/eamonxg/luci-app-aurora-config.git" "" "$custom_feed_dir" "eamonxg/luci-app-aurora-config" "luci-app-aurora-config"; then
+        rm -rf "$custom_feed_dir"
+        return 1
+    fi
+
     register_local_feed_source "$custom_feed_dir" "$feeds_path"
 
     echo "正在更新 $custom_feed_name 本地 feed 索引..."
