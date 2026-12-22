@@ -92,8 +92,8 @@ install_custom_feed() {
         cups tcping v2ray-geodata luci-lib-taskd
         luci-app-netwiz luci-app-adguardhome luci-app-mosdns geo2txt
         luci-app-passwall
-        oaf open-app-filter luci-app-oaf lucky luci-app-lucky luci-app-easytier luci-app-nikki
-        luci-app-emmc-health luci-app-airoha-npu luci-app-usteer-plus luci-app-multiddns luci-app-substore
+        oaf open-app-filter luci-app-oaf lucky luci-app-lucky easytier luci-app-easytier nikki luci-app-nikki mihomo-meta
+        luci-app-emmc-health luci-app-airoha-npu luci-app-usteer-plus luci-app-multiddns luci-app-substore luci-theme-aurora luci-app-aurora-config
     )
     local custom_feed_sources=()
     local missing_feed_dirs=()
@@ -120,8 +120,8 @@ install_custom_feed() {
         "sbwml/luci-app-mosdns|https://github.com/sbwml/luci-app-mosdns.git|v5|mosdns luci-app-mosdns geo2txt"
         "Openwrt-Passwall/openwrt-passwall|https://github.com/Openwrt-Passwall/openwrt-passwall.git|main|luci-app-passwall"
         "ps2zhuantou/multiddns|https://github.com/ps2zhuantou/multiddns.git|main|luci-app-multiddns"
-        "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki"
-        "ps2zhuantou/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|luci-app-easytier"
+        "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki mihomo-meta"
+        "ps2zhuantou/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|easytier luci-app-easytier"
         "XiaoHaiSly/luci-app-substore|https://github.com/XiaoHaiSly/luci-app-substore.git|main|luci-app-substore"
     )
 
