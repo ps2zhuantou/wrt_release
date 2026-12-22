@@ -93,7 +93,7 @@ install_custom_feed() {
         cups tcping v2ray-geodata luci-lib-taskd
         luci-app-netwiz luci-app-adguardhome luci-app-mosdns geo2txt
         luci-app-passwall
-        oaf open-app-filter luci-app-oaf lucky luci-app-lucky luci-app-easytier
+        oaf open-app-filter luci-app-oaf lucky luci-app-lucky luci-app-easytier luci-app-nikki
         luci-app-emmc-health luci-app-airoha-npu luci-app-usteer-plus luci-app-multiddns
     )
     local custom_feed_sources=()
@@ -121,6 +121,7 @@ install_custom_feed() {
         "sbwml/luci-app-mosdns|https://github.com/sbwml/luci-app-mosdns.git|v5|mosdns luci-app-mosdns geo2txt"
         "Openwrt-Passwall/openwrt-passwall|https://github.com/Openwrt-Passwall/openwrt-passwall.git|main|luci-app-passwall"
         "ps2zhuantou/multiddns|https://github.com/ps2zhuantou/multiddns.git|main|luci-app-multiddns"
+        "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki"
     )
 
     feeds_path=$(get_feeds_path)
