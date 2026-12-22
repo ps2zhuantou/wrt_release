@@ -86,7 +86,6 @@ install_custom_feed() {
         v2dat adguardhome \
         taskd luci-lib-xterm luci-lib-taskd \
         lucky luci-app-lucky luci-app-amlogic \
-        easytier luci-app-easytier \
         cups luci-app-cupsd
     )
     local required_feed_dirs=(
@@ -122,6 +121,7 @@ install_custom_feed() {
         "Openwrt-Passwall/openwrt-passwall|https://github.com/Openwrt-Passwall/openwrt-passwall.git|main|luci-app-passwall"
         "ps2zhuantou/multiddns|https://github.com/ps2zhuantou/multiddns.git|main|luci-app-multiddns"
         "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki"
+        "EasyTier/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|luci-app-easytier"
     )
 
     feeds_path=$(get_feeds_path)
