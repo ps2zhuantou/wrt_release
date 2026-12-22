@@ -93,7 +93,7 @@ install_custom_feed() {
         luci-app-netwiz luci-app-adguardhome luci-app-mosdns geo2txt
         luci-app-passwall
         oaf open-app-filter luci-app-oaf lucky luci-app-lucky luci-app-easytier luci-app-nikki
-        luci-app-emmc-health luci-app-airoha-npu luci-app-usteer-plus luci-app-multiddns
+        luci-app-emmc-health luci-app-airoha-npu luci-app-usteer-plus luci-app-multiddns luci-app-substore
     )
     local custom_feed_sources=()
     local missing_feed_dirs=()
@@ -121,7 +121,8 @@ install_custom_feed() {
         "Openwrt-Passwall/openwrt-passwall|https://github.com/Openwrt-Passwall/openwrt-passwall.git|main|luci-app-passwall"
         "ps2zhuantou/multiddns|https://github.com/ps2zhuantou/multiddns.git|main|luci-app-multiddns"
         "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki"
-        "EasyTier/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|luci-app-easytier"
+        "ps2zhuantou/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|luci-app-easytier"
+        "XiaoHaiSly/luci-app-substore|https://github.com/XiaoHaiSly/luci-app-substore.git|main|luci-app-substore"
     )
 
     feeds_path=$(get_feeds_path)
