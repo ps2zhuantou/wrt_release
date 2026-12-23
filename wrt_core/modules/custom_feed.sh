@@ -119,10 +119,6 @@ install_custom_feed() {
         "huchd0/luci-app-netwiz|https://github.com/huchd0/luci-app-netwiz.git|master|luci-app-netwiz"
         "sbwml/luci-app-mosdns|https://github.com/sbwml/luci-app-mosdns.git|v5|mosdns luci-app-mosdns geo2txt"
         "Openwrt-Passwall/openwrt-passwall|https://github.com/Openwrt-Passwall/openwrt-passwall.git|main|luci-app-passwall"
-        "ps2zhuantou/multiddns|https://github.com/ps2zhuantou/multiddns.git|main|luci-app-multiddns"
-        "nikkinikki-org/OpenWrt-nikki|https://github.com/nikkinikki-org/OpenWrt-nikki.git|main|nikki luci-app-nikki mihomo-meta"
-        "ps2zhuantou/luci-app-easytier|https://github.com/ps2zhuantou/luci-app-easytier.git|main|easytier luci-app-easytier"
-        "XiaoHaiSly/luci-app-substore|https://github.com/XiaoHaiSly/luci-app-substore.git|main|luci-app-substore"
     )
 
     feeds_path=$(get_feeds_path)
